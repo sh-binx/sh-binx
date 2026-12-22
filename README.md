@@ -1,6 +1,6 @@
 # Daehee Cho
 
-Founder / AI Engineer at [undefined Labs](https://undefined-labs.dev), based in Seoul.
+Founder / AI Agent Engineer at [undefined Labs](https://undefined-labs.dev), based in Seoul.
 
 I work with AI agents to build software and automate workflows. The questions I am working on now are how agents retain useful project context, use tools with the right constraints, and verify the outcome of an action.
 
