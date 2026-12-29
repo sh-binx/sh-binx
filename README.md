@@ -25,7 +25,7 @@ Clients stay unnamed.
 
 ## Games
 
-**[NOVA ACE](https://undefined-labs.dev/en/projects/nova-ace)**, a 3D shooter, was released in the Toss app in November 2026. [HARD DECK](https://undefined-labs.dev/en/projects/hard-deck), [STONE STILL](https://undefined-labs.dev/en/projects/stone-still) and [GROW DARK](https://undefined-labs.dev/en/projects/grow-dark) are in development.
+**[NOVA ACE](https://undefined-labs.dev/en/projects/nova-ace)**, a 3D shooter, came out in the Toss app in November 2026 and on ONE store, a Korean Android app store, in December. **[GROW DARK](https://undefined-labs.dev/en/projects/grow-dark)**, a space arcade game, came out on ONE store in December 2026. [HARD DECK](https://undefined-labs.dev/en/projects/hard-deck) and [STONE STILL](https://undefined-labs.dev/en/projects/stone-still) are in development.
 
 ## Notes and contact
 
