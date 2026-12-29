@@ -2,20 +2,33 @@
 
 Founder / AI Agent Engineer at [undefined Labs](https://undefined-labs.dev), based in Seoul.
 
-I work with AI agents to build software and automate workflows. The questions I am working on now are how agents retain useful project context, use tools with the right constraints, and verify the outcome of an action.
+I build business systems, AI automation and consumer apps, and run several of them myself. I decide what to build and check the result. AI agents do most of the research, code and repeated testing in between.
 
-## Current AI and automation work
+## Client systems
 
-**[Agent context and verification](https://github.com/sh-binx/AI_Lab/blob/main/notes/agent-context.md)** — current work on bounded context loading across agent sessions. The note records one measured snapshot and what it does not tell us about task accuracy. [Harness case study](https://undefined-labs.dev/process/agent-harness)
+Clients stay unnamed.
 
-## Completed work
+- **Order and billing system for a food company.** Orders, production, delivery, client billing and payroll in one place.
+- **Freight dispatch app and admin website.** Drivers accept requests and settle the details by chat. The Android app is on Google Play.
+- **Sales analysis system for a franchise head office.** Daily results for every store on one screen, with sharp drops picked out automatically.
+- **Operations system for restaurants.** Shifts, attendance, closing reports and stock.
 
-**[Frontii](https://trend.undefined-labs.dev)** — a source-to-wiki workflow that published AI news briefs from May 16 to December 22, 2026. Publishing has ended. The 203 briefs and the linked wiki are still open to read. [Last brief](https://trend.undefined-labs.dev/daily/2026-12-22) · [Engineering note](https://github.com/sh-binx/AI_Lab/blob/main/notes/ai-trend-notifier.md)
+[More client work](https://undefined-labs.dev/en/projects#client-work)
 
-## Public notes
+## Running now
 
-[AI Lab](https://github.com/sh-binx/AI_Lab) collects these public notes alongside earlier ML/DL learning code. The notes describe systems and measured observations; the underlying private implementations are not included.
+- **AI agents for our own operations.** They collect inquiries, research and review drafts. A separate check looks for failures every ten minutes.
+- **[Screen Guide](https://undefined-labs.dev/en/projects/screen-guide).** A voice assistant that sees the screen a client is stuck on and says what to press next.
+- **[Huggr](https://huggr.pet/en).** A pet platform for Korea. Places, stays, care and news are together, so there is no need to filter a general map or booking site for pet-friendly results.
+- **[Tenth](https://undefined-labs.dev/en/projects/quant-ai-lab).** A paper trading account for US stocks. Four AI roles argue for, argue against, stay neutral and decide. No real money is involved.
+- **[Curiospan](https://undefined-labs.dev/en/projects/curiospan).** Short science videos, automated from production to publishing.
 
-## Contact
+## Games
 
-For a project or collaboration, [get in touch](https://undefined-labs.dev/contact).
+**[NOVA ACE](https://undefined-labs.dev/en/projects/nova-ace)**, a 3D shooter, was released in the Toss app in November 2026. [HARD DECK](https://undefined-labs.dev/en/projects/hard-deck), [STONE STILL](https://undefined-labs.dev/en/projects/stone-still) and [GROW DARK](https://undefined-labs.dev/en/projects/grow-dark) are in development.
+
+## Notes and contact
+
+[AI Lab](https://github.com/sh-binx/AI_Lab) holds public engineering notes and earlier ML code. The code behind the systems above is private.
+
+For a project or collaboration, [get in touch](https://undefined-labs.dev/en/contact).
