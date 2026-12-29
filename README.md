@@ -11,7 +11,7 @@ Clients stay unnamed.
 - **Order and billing system for a food company.** Orders, production, delivery, client billing and payroll in one place.
 - **Freight dispatch app and admin website.** Drivers accept requests and settle the details by chat. The Android app is on Google Play.
 - **Sales analysis system for a franchise head office.** Daily results for every store on one screen, with sharp drops picked out automatically.
-- **Operations system for restaurants.** Shifts, attendance, closing reports and stock.
+- **Operations system for restaurants.** Shifts, attendance, closing reports and stock. Now in a trial run.
 
 [More client work](https://undefined-labs.dev/en/projects#client-work)
 
